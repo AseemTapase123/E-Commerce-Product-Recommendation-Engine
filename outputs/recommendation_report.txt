@@ -1,0 +1,27 @@
+==========================================================================
+          SYSTEM AUDIT REPORT: PRODUCT RECOMMENDATION ENGINE EXECUTION    
+==========================================================================
+
+User Profile Target: Aseem Tapase (ID: U001)
+ - Logged Searches: ['keyboard', 'office']
+ - Cart Snapshot:  ['P102']
+ - Past Checkouts: ['P107']
+--------------------------------------------------------------------------
+ Generated Real-Time Recommendations (Heap-Optimized):
+   1. ID: P102 | Name: Mechanical Ergonomic Keyboard  | Score: 15.2
+   2. ID: P101 | Name: Ultra Wireless ANC Headphones  | Score: 9.5
+   3. ID: P106 | Name: 4K Ultra-HD Streaming Webcam   | Score: 8.9
+
+==========================================================================
+
+User Profile Target: Rahul Sharma (ID: U002)
+ - Logged Searches: ['running']
+ - Cart Snapshot:  ['P104']
+ - Past Checkouts: []
+--------------------------------------------------------------------------
+ Generated Real-Time Recommendations (Heap-Optimized):
+   1. ID: P104 | Name: Pro Hydro-Weave Running Shoes  | Score: 12.1
+   2. ID: P105 | Name: Stainless Steel Insulated Flask | Score: 9.4
+   3. ID: P108 | Name: Cross-Training Leather Gym Gloves | Score: 9.0
+
+==========================================================================

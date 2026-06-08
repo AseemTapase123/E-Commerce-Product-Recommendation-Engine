@@ -1,0 +1,2 @@
+# This project uses native Python algorithms and data structures.
+# No heavy third-party framework wrappers are required.

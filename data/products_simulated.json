@@ -1,0 +1,57 @@
+[
+    {
+        "product_id": "P101",
+        "title": "Ultra Wireless ANC Headphones",
+        "category": "Electronics",
+        "tags": [
+            "audio",
+            "wireless",
+            "music"
+        ],
+        "base_rating": 4.5
+    },
+    {
+        "product_id": "P102",
+        "title": "Mechanical Ergonomic Keyboard",
+        "category": "Electronics",
+        "tags": [
+            "typing",
+            "gaming",
+            "office"
+        ],
+        "base_rating": 4.2
+    },
+    {
+        "product_id": "P103",
+        "title": "Ergonomic Office Smart Chair",
+        "category": "Furniture",
+        "tags": [
+            "chair",
+            "office",
+            "comfort"
+        ],
+        "base_rating": 4.7
+    },
+    {
+        "product_id": "P104",
+        "title": "Pro Hydro-Weave Running Shoes",
+        "category": "Fitness",
+        "tags": [
+            "shoes",
+            "running",
+            "sports"
+        ],
+        "base_rating": 4.1
+    },
+    {
+        "product_id": "P105",
+        "title": "Stainless Steel Insulated Flask",
+        "category": "Fitness",
+        "tags": [
+            "water",
+            "gym",
+            "bottle"
+        ],
+        "base_rating": 4.4
+    }
+]

@@ -1,0 +1,27 @@
+[
+    {
+        "user_id": "U001",
+        "username": "Aseem Tapase",
+        "searches": [
+            "keyboard",
+            "office"
+        ],
+        "cart": [
+            "P102"
+        ],
+        "purchased": [
+            "P107"
+        ]
+    },
+    {
+        "user_id": "U002",
+        "username": "Rahul Sharma",
+        "searches": [
+            "running"
+        ],
+        "cart": [
+            "P104"
+        ],
+        "purchased": []
+    }
+]
